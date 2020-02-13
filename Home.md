@@ -14,4 +14,5 @@ apikey: TdWaMfjPIuyD2Wt96UGtpJLZiAPDjc6w
 
 https://openweathermap.org/  
 https://openweathermap.org/api  
-apikey: 4fd4cec874c7634f89c637cec5262f4c
+apikey: 4fd4cec874c7634f89c637cec5262f4c  
+example: https://api.openweathermap.org/data/2.5/weather?q=Brno,cz&appid=4fd4cec874c7634f89c637cec5262f4c
