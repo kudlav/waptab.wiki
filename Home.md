@@ -11,3 +11,7 @@ https://www.start-a-better-new-tab.com/
 https://www.accuweather.com/  
 https://developer.accuweather.com/accuweather-forecast-api/apis  
 apikey: TdWaMfjPIuyD2Wt96UGtpJLZiAPDjc6w
+
+https://openweathermap.org/
+https://openweathermap.org/api
+apikey: 4fd4cec874c7634f89c637cec5262f4c
