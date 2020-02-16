@@ -1,5 +1,5 @@
 # Single page application
-- [ ] HTML
+- [X] HTML
 - [ ] JS
 - [X] CSS
 
