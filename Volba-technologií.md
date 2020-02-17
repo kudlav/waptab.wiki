@@ -1,6 +1,6 @@
 # Single page application
 - [X] HTML
-- [ ] JS
+- [X] JS
 - [X] CSS
 
 ## ✔ HTML stránka:
