@@ -1,5 +1,5 @@
-- modální okna - konfigurace stránky (pozadí + počet sloupců)
-- modální okna - konfigurace widgetů - uvnitř widgetu místo obsahu??
+- konfigurace stránky - modální okno (pozadí + počet sloupců)
+- konfigurace widgetů - uvnitř widgetu místo obsahu??
 - implementace widgetů
 - přidání widgetu
 - search bar
