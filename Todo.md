@@ -1,4 +1,4 @@
-- konfigurace stránky - modální okno (pozadí + počet sloupců)
+- konfigurace stránky - modální okno pozadí
 - konfigurace widgetů - uvnitř widgetu místo obsahu??
 - implementace widgetů
 - přidání widgetu
