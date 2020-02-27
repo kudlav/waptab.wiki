@@ -6,6 +6,9 @@ https://start.me/start/cz/byznys
 
 https://www.start-a-better-new-tab.com/
 
+## Poloha
+https://opencagedata.com/api
+
 ---
 ## Accuweather 50/day  
 https://www.accuweather.com/  
