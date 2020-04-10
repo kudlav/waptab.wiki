@@ -1,3 +1,0 @@
-- konfigurace widgetů - uvnitř widgetu místo obsahu??
-- implementace widgetů
-- přidání widgetu
